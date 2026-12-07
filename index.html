@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio de Carmen Pesquera, diseñadora gráfica y de producto.">
+  <title>Carmen Pesquera — Portfolio</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="portfolio.js" defer></script>
+</head>
+<body>
+  <header class="cabecera">
+    <a class="firma" href="./">Carmen Pesquera</a>
+    <a href="#sobre-mi">Sobre mí</a>
+  </header>
+  <main>
+    <section class="proyectos" aria-labelledby="nombre-proyecto">
+      <div class="resumen">
+        <p id="disciplina">Identidad visual · Packaging</p>
+        <h1 id="nombre-proyecto" tabindex="-1">Aiko cacao</h1>
+        <p id="descripcion">Una marca de chocolate pensada para regalar y convertir la degustación en un ritual. El proyecto reúne identidad, packaging y coleccionables.</p>
+        <nav class="selector" aria-label="Proyectos" hidden>
+          <button type="button" aria-pressed="true" data-proyecto="aiko">Aiko cacao</button>
+          <button type="button" aria-pressed="false" data-proyecto="alivio">Alivio</button>
+        </nav>
+      </div>
+      <figure class="portada" id="portada" data-proyecto="aiko">
+        <img id="foto-proyecto" alt="" hidden>
+        <div class="marca" id="marca" aria-hidden="true">aiko<span>cacao</span></div>
+        <figcaption id="leyenda">Portada tipográfica provisional</figcaption>
+      </figure>
+    </section>
+    <noscript>
+      <section class="sobre">
+        <h2>Alivio</h2>
+        <p>Un kit de bienestar auditivo para perros sensibles al ruido, diseñado para facilitar una habituación progresiva.</p>
+      </section>
+    </noscript>
+    <section class="sobre" id="sobre-mi">
+      <h2>Sobre mí</h2>
+      <p>Soy Carmen Pesquera, diseñadora gráfica y de producto. Me interesa cómo la identidad visual, el diseño físico y la experiencia de uso se conectan en un mismo proyecto.</p>
+    </section>
+  </main>
+  <footer>Carmen Pesquera · Diseño gráfico y de producto</footer>
+</body>
+</html>
