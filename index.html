@@ -3,44 +3,64 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Portfolio de Carmen Pesquera, diseñadora gráfica y de producto.">
-  <title>Carmen Pesquera — Portfolio</title>
+  <meta name="description" content="Porfolio de Carmen Pesquera, diseñadora gráfica y de producto.">
+  <title>Carmen Pesquera — Diseño gráfico y de producto</title>
   <link rel="stylesheet" href="estilos.css">
   <script src="portfolio.js" defer></script>
 </head>
-<body>
-  <header class="cabecera">
-    <a class="firma" href="./">Carmen Pesquera</a>
-    <a href="#sobre-mi">Sobre mí</a>
+<body class="inicio">
+  <header class="cabecera cabecera--foto">
+    <a class="firma" href="index.html">Carmen Pesquera</a>
+    <nav class="navegacion" aria-label="Principal">
+      <a href="index.html" aria-current="page">Proyectos</a>
+      <a href="sobre-mi.html">Sobre mí</a>
+    </nav>
   </header>
-  <main>
-    <section class="proyectos" aria-labelledby="nombre-proyecto">
-      <div class="resumen">
-        <p id="disciplina">Identidad visual · Packaging</p>
-        <h1 id="nombre-proyecto" tabindex="-1">Aiko cacao</h1>
-        <p id="descripcion">Una marca de chocolate pensada para regalar y convertir la degustación en un ritual. El proyecto reúne identidad, packaging y coleccionables.</p>
-        <nav class="selector" aria-label="Proyectos" hidden>
-          <button type="button" aria-pressed="true" data-proyecto="aiko">Aiko cacao</button>
-          <button type="button" aria-pressed="false" data-proyecto="alivio">Alivio</button>
-        </nav>
-      </div>
-      <figure class="portada" id="portada" data-proyecto="aiko">
-        <img id="foto-proyecto" alt="" hidden>
-        <div class="marca" id="marca" aria-hidden="true">aiko<span>cacao</span></div>
-        <figcaption id="leyenda">Portada tipográfica provisional</figcaption>
-      </figure>
-    </section>
-    <noscript>
-      <section class="sobre">
-        <h2>Alivio</h2>
-        <p>Un kit de bienestar auditivo para perros sensibles al ruido, diseñado para facilitar una habituación progresiva.</p>
-      </section>
-    </noscript>
-    <section class="sobre" id="sobre-mi">
-      <h2>Sobre mí</h2>
-      <p>Soy Carmen Pesquera, diseñadora gráfica y de producto. Me interesa cómo la identidad visual, el diseño físico y la experiencia de uso se conectan en un mismo proyecto.</p>
-    </section>
+
+  <main class="visor" id="proyectos">
+    <h1 class="solo-lectores">Proyectos de Carmen Pesquera</h1>
+    <div class="escena" id="escena">
+      <article class="proyecto" id="aiko" data-proyecto="aiko" aria-labelledby="titulo-aiko">
+        <a class="enlace-proyecto" href="aiko.html" aria-labelledby="titulo-aiko" aria-describedby="descripcion-aiko">
+          <div class="portada">
+            <img src="fondos/ChatGPT%20Image%2018%20ago%202026%2C%2012_43_07.png" width="1448" height="1086" alt="Estuche negro abierto con cajones y piezas de color rojo, naranja y cobre." fetchpriority="high" draggable="false">
+          </div>
+          <div class="ficha">
+            <p class="disciplina">Identidad visual y packaging</p>
+            <div class="marco-titulo"><h2 id="titulo-aiko">Aiko <em>cacao</em></h2></div>
+            <p class="descripcion" id="descripcion-aiko">Identidad y estuche para una marca de chocolate.</p>
+            <span class="llamada">Ver proyecto <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+      </article>
+
+      <article class="proyecto" id="alivio" data-proyecto="alivio" aria-labelledby="titulo-alivio">
+        <a class="enlace-proyecto" href="alivio.html" aria-labelledby="titulo-alivio" aria-describedby="descripcion-alivio">
+          <div class="portada">
+            <img src="fondos/IMG_6932.jpg" width="3024" height="4032" alt="Fotografía ambiental de una mesa oscura con un libro abierto, junto a un ventanal con helechos." decoding="async" draggable="false">
+          </div>
+          <div class="ficha">
+            <p class="disciplina">Diseño de producto</p>
+            <div class="marco-titulo"><h2 id="titulo-alivio">Alivio</h2></div>
+            <p class="descripcion" id="descripcion-alivio">Un kit de bienestar auditivo para perros sensibles al ruido.</p>
+            <span class="llamada">Ver proyecto <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+      </article>
+    </div>
+
+    <div class="controles" hidden>
+      <p class="ayuda">
+        <span class="ayuda-raton">Rueda para cambiar</span>
+        <span class="ayuda-tactil">Desliza para cambiar</span>
+        <span aria-hidden="true">↕</span>
+      </p>
+      <nav class="selector" aria-label="Cambiar de proyecto">
+        <button type="button" aria-controls="escena" aria-pressed="true" data-proyecto="aiko">Aiko cacao</button>
+        <button type="button" aria-controls="escena" aria-pressed="false" data-proyecto="alivio">Alivio</button>
+      </nav>
+    </div>
+    <p class="solo-lectores" role="status" id="proyecto-actual"></p>
   </main>
-  <footer>Carmen Pesquera · Diseño gráfico y de producto</footer>
 </body>
 </html>

@@ -1,22 +1,22 @@
 # Portfolio de Carmen Pesquera
 
-Primera versión estática con Aiko cacao y Alivio. Funciona con HTML, CSS y JavaScript, sin dependencias ni base de datos.
+Porfolio estático con Aiko cacao y Alivio. Funciona con HTML, CSS y JavaScript, sin dependencias ni base de datos.
 
 ## Abrir en tu ordenador
 
-Descomprime el ZIP y abre `index.html` en el navegador. El selector cambia el título, la descripción y la portada. Las portadas tipográficas son provisionales.
+Abre `index.html` en el navegador desde esta carpeta. Cambia de proyecto con la rueda del ratón, un gesto de deslizamiento, los botones o las flechas del teclado. Pulsa la imagen para abrir la ficha y baja para leer el contenido.
 
 ## Editar con Codex
 
-Abre en Codex la carpeta descomprimida, la que contiene `index.html`.
+Abre en Codex la carpeta que contiene `index.html`.
 
-- `index.html` contiene la estructura, el primer proyecto que se ve antes de que cargue JavaScript y la sección «Sobre mí».
+- `index.html` contiene el visor a pantalla completa.
+- `aiko.html` y `alivio.html` contienen las fichas de proyecto.
+- `sobre-mi.html` contiene la presentación y la sección «Sobre mí».
 - `estilos.css` contiene el diseño y la adaptación a móvil.
-- `portfolio.js` contiene los proyectos y controla sus transiciones.
-- `imagenes/` es donde van tus imágenes. Guarda una portada, por ejemplo `imagenes/aiko.webp`, y pon esa ruta en `imagen` y una descripción en `alt` dentro del proyecto en `portfolio.js`.
-
-Si cambias el texto del primer proyecto, actualízalo también en el HTML. Si añades otro, añade sus datos en JavaScript y su botón en el selector del HTML.
+- `portfolio.js` controla el selector y las transiciones según la preferencia de movimiento del dispositivo.
+- `fondos/` contiene las dos fotos. Cada ficha del HTML apunta a su archivo con una ruta relativa y describe la foto en el atributo `alt`.
 
 ## Llevarlo a GitHub
 
-Crea un repositorio y sube el contenido de la carpeta descomprimida, con `index.html` en la raíz y conservando la carpeta `imagenes/`. Cuando conectes un alojamiento estático al repositorio, usa esa raíz como carpeta de publicación. El proyecto no necesita ningún comando de compilación.
+Cuando publiques en GitHub Pages, usa como origen la raíz del repositorio y sube también la carpeta `fondos/`. Las rutas relativas funcionan bajo `/PORTFOLIO/`. La publicación no requiere compilar el código.
